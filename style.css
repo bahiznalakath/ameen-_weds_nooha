@@ -536,16 +536,6 @@ body {
   background: var(--black-soft);
 }
 
-.action-btn.ghost {
-  color: var(--black);
-  background: #ede7d8;
-  border: 1px solid rgba(201, 158, 50, 0.45);
-}
-
-.action-btn.ghost:hover {
-  background: #e4dcc8;
-}
-
 /* Footer */
 .card-footer {
   padding-top: 8px;
@@ -573,78 +563,6 @@ body {
 .color-dots span:nth-child(1) { background: var(--black); }
 .color-dots span:nth-child(2) { background: var(--gold); }
 .color-dots span:nth-child(3) { background: var(--off-white); }
-
-/* Modal */
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 40;
-  display: grid;
-  place-items: center;
-  padding: 20px;
-  background: rgba(8, 8, 9, 0.78);
-  backdrop-filter: blur(8px);
-}
-
-.modal-backdrop[hidden] {
-  display: none;
-}
-
-.modal-box {
-  width: 100%;
-  max-width: 390px;
-  background: var(--off-white);
-  border-radius: 22px;
-  padding: 24px;
-  border: 1.5px solid rgba(201, 158, 50, 0.5);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-  animation: popIn 0.25s ease;
-}
-
-.modal-box h3 {
-  margin: 0 0 6px;
-  font-size: 1.2rem;
-  color: var(--black);
-}
-
-.modal-desc {
-  margin: 0 0 16px;
-  font-size: 0.86rem;
-  color: var(--text-muted);
-}
-
-.field-label {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--black);
-}
-
-.field-input {
-  width: 100%;
-  padding: 11px 13px;
-  margin-bottom: 14px;
-  border-radius: 12px;
-  border: 1.5px solid #d9d1c0;
-  background: #fff;
-  font-family: inherit;
-  font-size: 0.95rem;
-  color: var(--black);
-  outline: none;
-}
-
-.field-input:focus {
-  border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(201, 158, 50, 0.18);
-}
-
-.modal-actions {
-  display: flex;
-  justify-content: flex-end;
-  gap: 10px;
-  margin-top: 6px;
-}
 
 /* Toast */
 .toast {

@@ -2,30 +2,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const coverOverlay = document.getElementById("coverOverlay");
   const openCardBtn = document.getElementById("openCardBtn");
   const shareBtn = document.getElementById("shareBtn");
-  const editDateBtn = document.getElementById("editDateBtn");
-  const dateModal = document.getElementById("dateModal");
-  const cancelModalBtn = document.getElementById("cancelModalBtn");
-  const dateForm = document.getElementById("dateForm");
-  const dateInput = document.getElementById("dateInput");
-  const noteInput = document.getElementById("noteInput");
-  const displayDate = document.getElementById("displayDate");
-  const displayDateNote = document.getElementById("displayDateNote");
-  const coverDateText = document.getElementById("coverDateText");
   const toast = document.getElementById("toast");
   const petalsContainer = document.getElementById("petals-container");
-
-  // Load saved date if user updated it previously
-  const savedDate = localStorage.getItem("wedding_date_text_v2");
-  const savedNote = localStorage.getItem("wedding_date_note_v2");
-  if (savedDate) {
-    displayDate.textContent = savedDate;
-    coverDateText.textContent = savedNote ? `${savedDate} • ${savedNote}` : savedDate;
-    dateInput.value = savedDate;
-  }
-  if (savedNote) {
-    displayDateNote.textContent = savedNote;
-    noteInput.value = savedNote;
-  }
 
   // Open invitation cover
   openCardBtn.addEventListener("click", () => {
@@ -58,9 +36,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Share button
   shareBtn.addEventListener("click", async () => {
-    const currentDate = displayDate.textContent.trim();
-    const currentDay = displayDateNote.textContent.trim();
-    const shareText = `You're invited to the wedding of Ameen M K & Nooh K on ${currentDate} (${currentDay}) at 4:00 PM — EP Garden, Chathalloor.`;
+    const shareText =
+      "You're invited to the wedding of Ameen M K & Nooh K on 17 January 2027 (Sunday) at 4:00 PM — EP Garden, Chathalloor.";
 
     if (navigator.share) {
       try {
@@ -81,40 +58,5 @@ document.addEventListener("DOMContentLoaded", () => {
     } catch {
       showToast("Ready to share: Ameen M K & Nooh K");
     }
-  });
-
-  // Change Date modal
-  editDateBtn.addEventListener("click", () => {
-    dateInput.value = displayDate.textContent.trim();
-    noteInput.value = displayDateNote.textContent.trim();
-    dateModal.hidden = false;
-    dateInput.focus();
-  });
-
-  cancelModalBtn.addEventListener("click", () => {
-    dateModal.hidden = true;
-  });
-
-  dateModal.addEventListener("click", (e) => {
-    if (e.target === dateModal) {
-      dateModal.hidden = true;
-    }
-  });
-
-  dateForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const newDate = dateInput.value.trim();
-    const newNote = noteInput.value.trim() || "Sunday";
-    if (!newDate) return;
-
-    displayDate.textContent = newDate;
-    displayDateNote.textContent = newNote;
-    coverDateText.textContent = `${newDate} • ${newNote}`;
-
-    localStorage.setItem("wedding_date_text_v2", newDate);
-    localStorage.setItem("wedding_date_note_v2", newNote);
-
-    dateModal.hidden = true;
-    showToast(`Date updated to ${newDate}`);
   });
 });

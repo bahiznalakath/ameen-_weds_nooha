@@ -65,7 +65,7 @@
         <span class="cover-amp">&amp;</span>
         <span>Nooh K</span>
       </h1>
-      <p class="cover-date" id="coverDateText">17 January 2027 • Sunday</p>
+      <p class="cover-date">17 January 2027 • Sunday</p>
       <button class="open-btn" id="openCardBtn" type="button">
         <span>Open Invitation</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -165,8 +165,8 @@
             </svg>
           </div>
           <span class="detail-label">Date</span>
-          <strong class="detail-value" id="displayDate">17 January 2027</strong>
-          <span class="detail-note" id="displayDateNote">Sunday</span>
+          <strong class="detail-value">17 January 2027</strong>
+          <span class="detail-note">Sunday</span>
         </div>
 
         <div class="detail-box">
@@ -219,14 +219,6 @@
           </svg>
           <span>Share Card</span>
         </button>
-
-        <button class="action-btn ghost" id="editDateBtn" type="button" title="Change date">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 20h9"/>
-            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
-          </svg>
-          <span>Change Date</span>
-        </button>
       </section>
 
       <!-- Footer -->
@@ -238,37 +230,6 @@
       </footer>
     </article>
   </main>
-
-  <!-- Modal to Change Date -->
-  <div class="modal-backdrop" id="dateModal" hidden>
-    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <h3 id="modalTitle">Update Wedding Date</h3>
-      <p class="modal-desc">Enter the date and day you want displayed on the invitation card.</p>
-      <form id="dateForm">
-        <label class="field-label" for="dateInput">Date</label>
-        <input
-          class="field-input"
-          id="dateInput"
-          type="text"
-          value="17 January 2027"
-          placeholder="e.g. 17 January 2027"
-          required
-        />
-        <label class="field-label" for="noteInput">Day / Subtext</label>
-        <input
-          class="field-input"
-          id="noteInput"
-          type="text"
-          value="Sunday"
-          placeholder="e.g. Sunday"
-        />
-        <div class="modal-actions">
-          <button class="action-btn ghost" id="cancelModalBtn" type="button">Cancel</button>
-          <button class="action-btn primary" type="submit">Save Date</button>
-        </div>
-      </form>
-    </div>
-  </div>
 
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
