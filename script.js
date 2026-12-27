@@ -15,11 +15,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const petalsContainer = document.getElementById("petals-container");
 
   // Load saved date if user updated it previously
-  const savedDate = localStorage.getItem("wedding_date_text");
-  const savedNote = localStorage.getItem("wedding_date_note");
+  const savedDate = localStorage.getItem("wedding_date_text_v2");
+  const savedNote = localStorage.getItem("wedding_date_note_v2");
   if (savedDate) {
     displayDate.textContent = savedDate;
-    coverDateText.textContent = savedDate;
+    coverDateText.textContent = savedNote ? `${savedDate} • ${savedNote}` : savedDate;
     dateInput.value = savedDate;
   }
   if (savedNote) {
@@ -32,17 +32,17 @@ document.addEventListener("DOMContentLoaded", () => {
     coverOverlay.classList.add("is-hidden");
   });
 
-  // Create colorful floating petals
-  const petalColors = ["#D4AF37", "#E6C875", "#F3E5AB", "#7FA692", "#C59B43"];
-  for (let i = 0; i < 22; i++) {
+  // Create subtle gold & off-white floating particles
+  const particleColors = ["#E5C158", "#C99E32", "#F7F4EC", "#D4AF37"];
+  for (let i = 0; i < 20; i++) {
     const petal = document.createElement("span");
     petal.className = "petal";
-    const size = 8 + Math.random() * 10;
+    const size = 5 + Math.random() * 6;
     petal.style.width = `${size}px`;
-    petal.style.height = `${size * 1.3}px`;
+    petal.style.height = `${size}px`;
     petal.style.left = `${Math.random() * 100}%`;
-    petal.style.background = petalColors[i % petalColors.length];
-    petal.style.animationDuration = `${7 + Math.random() * 8}s`;
+    petal.style.background = particleColors[i % particleColors.length];
+    petal.style.animationDuration = `${8 + Math.random() * 9}s`;
     petal.style.animationDelay = `${Math.random() * 6}s`;
     petalsContainer.appendChild(petal);
   }
@@ -59,18 +59,19 @@ document.addEventListener("DOMContentLoaded", () => {
   // Share button
   shareBtn.addEventListener("click", async () => {
     const currentDate = displayDate.textContent.trim();
-    const shareText = `You're invited to the wedding of Ameen & Nooha on ${currentDate} at EP Garden, Chathalloor!`;
+    const currentDay = displayDateNote.textContent.trim();
+    const shareText = `You're invited to the wedding of Ameen M K & Nooh K on ${currentDate} (${currentDay}) at 4:00 PM — EP Garden, Chathalloor.`;
 
     if (navigator.share) {
       try {
         await navigator.share({
-          title: "Ameen & Nooha — Wedding Invitation",
+          title: "Ameen M K & Nooh K — Wedding Invitation",
           text: shareText,
           url: window.location.href,
         });
         return;
       } catch {
-        // Fallback to clipboard if user cancels or share fails
+        // Fallback to clipboard
       }
     }
 
@@ -78,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
       await navigator.clipboard.writeText(`${shareText} ${window.location.href}`);
       showToast("Invitation details copied!");
     } catch {
-      showToast("Ready to share: Ameen & Nooha • " + currentDate);
+      showToast("Ready to share: Ameen M K & Nooh K");
     }
   });
 
@@ -103,15 +104,15 @@ document.addEventListener("DOMContentLoaded", () => {
   dateForm.addEventListener("submit", (e) => {
     e.preventDefault();
     const newDate = dateInput.value.trim();
-    const newNote = noteInput.value.trim() || "Mark your calendar";
+    const newNote = noteInput.value.trim() || "Sunday";
     if (!newDate) return;
 
     displayDate.textContent = newDate;
-    coverDateText.textContent = newDate;
     displayDateNote.textContent = newNote;
+    coverDateText.textContent = `${newDate} • ${newNote}`;
 
-    localStorage.setItem("wedding_date_text", newDate);
-    localStorage.setItem("wedding_date_note", newNote);
+    localStorage.setItem("wedding_date_text_v2", newDate);
+    localStorage.setItem("wedding_date_note_v2", newNote);
 
     dateModal.hidden = true;
     showToast(`Date updated to ${newDate}`);

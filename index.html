@@ -3,50 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ameen &amp; Nooha — Wedding Invitation</title>
+  <title>Ameen M K &amp; Nooh K — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Animated colorful ambient background -->
+  <!-- Obsidian Black & Gold ambient background -->
   <div class="bg-canvas" aria-hidden="true">
+    <div class="arabesque-pattern"></div>
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-    <div class="orb orb-4"></div>
     <div id="petals-container"></div>
   </div>
 
-  <!-- Envelope / Cover Overlay for interactive card opening -->
+  <!-- Cover Overlay -->
   <div class="cover-overlay" id="coverOverlay" role="dialog" aria-label="Wedding Invitation Cover">
     <div class="cover-card">
-      <div class="cover-ornament top">
-        <svg viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M10 20C45 20 65 5 100 5C135 5 155 20 190 20" stroke="url(#goldGrad1)" stroke-width="1.5" stroke-linecap="round"/>
-          <path d="M35 28C60 28 75 14 100 14C125 14 140 28 165 28" stroke="url(#goldGrad1)" stroke-width="1.2" stroke-linecap="round"/>
-          <circle cx="100" cy="5" r="3.5" fill="#D4AF37"/>
-          <circle cx="100" cy="14" r="2.5" fill="#E6C875"/>
+      <p class="cover-arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <div class="cover-ornament" aria-hidden="true">
+        <svg viewBox="0 0 220 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 18H86M134 18H208" stroke="url(#goldLine)" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M110 4L122 18L110 32L98 18L110 4Z" stroke="#E5C158" stroke-width="1.3" fill="rgba(212,175,55,0.16)"/>
+          <circle cx="110" cy="18" r="3" fill="#E5C158"/>
           <defs>
-            <linearGradient id="goldGrad1" x1="10" y1="5" x2="190" y2="28" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#B88B32"/>
-              <stop offset="0.5" stop-color="#F3E5AB"/>
-              <stop offset="1" stop-color="#B88B32"/>
+            <linearGradient id="goldLine" x1="12" y1="18" x2="208" y2="18" gradientUnits="userSpaceOnUse">
+              <stop stop-color="transparent"/>
+              <stop offset="0.3" stop-color="#D4AF37"/>
+              <stop offset="0.7" stop-color="#D4AF37"/>
+              <stop offset="1" stop-color="transparent"/>
             </linearGradient>
           </defs>
         </svg>
       </div>
-      <p class="cover-kicker">You Are Cordially Invited</p>
+      <p class="cover-kicker">Nikah Invitation • دعوة زفاف</p>
       <h1 class="cover-names">
-        <span>Ameen</span>
+        <span>Ameen M K</span>
         <span class="cover-amp">&amp;</span>
-        <span>Nooha</span>
+        <span>Nooh K</span>
       </h1>
-      <p class="cover-date" id="coverDateText">Jan 17</p>
+      <p class="cover-date" id="coverDateText">17 January 2027 • Sunday</p>
       <button class="open-btn" id="openCardBtn" type="button">
         <span>Open Invitation</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -59,93 +59,112 @@
   <!-- Main Invitation Card -->
   <main class="page-wrapper" id="mainCard">
     <article class="invitation-card">
-      <!-- Colorful decorative border & corner florals -->
-      <div class="card-border-glow" aria-hidden="true"></div>
-      <div class="corner-floral top-left" aria-hidden="true">
-        <svg viewBox="0 0 120 120" fill="none">
-          <path d="M12 108C12 55 55 12 108 12" stroke="url(#floralA)" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="24" cy="24" r="9" fill="#C59B43" opacity="0.75"/>
-          <circle cx="44" cy="18" r="6" fill="#2E5A44" opacity="0.65"/>
-          <circle cx="18" cy="44" r="6" fill="#2E5A44" opacity="0.65"/>
-          <circle cx="34" cy="34" r="4.5" fill="#E6C875"/>
-          <defs>
-            <linearGradient id="floralA" x1="12" y1="108" x2="108" y2="12" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#2E5A44"/>
-              <stop offset="0.5" stop-color="#C59B43"/>
-              <stop offset="1" stop-color="#E6C875"/>
-            </linearGradient>
-          </defs>
+      <!-- Gold & Black Arch Border -->
+      <div class="card-border-outer" aria-hidden="true"></div>
+      <div class="card-border-inner" aria-hidden="true"></div>
+
+      <!-- Arabesque Corner Ornaments -->
+      <div class="corner-ornament top-left" aria-hidden="true">
+        <svg viewBox="0 0 100 100" fill="none">
+          <path d="M8 92V28C8 16.954 16.954 8 28 8H92" stroke="#C99E32" stroke-width="1.6"/>
+          <path d="M16 68V28C16 21.373 21.373 16 28 16H68" stroke="#141414" stroke-width="1"/>
+          <path d="M24 24L32 16L40 24L32 32L24 24Z" fill="#C99E32" opacity="0.85"/>
         </svg>
       </div>
-      <div class="corner-floral bottom-right" aria-hidden="true">
-        <svg viewBox="0 0 120 120" fill="none">
-          <path d="M108 12C108 65 65 108 12 108" stroke="url(#floralB)" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="96" cy="96" r="9" fill="#C59B43" opacity="0.75"/>
-          <circle cx="76" cy="102" r="6" fill="#2E5A44" opacity="0.65"/>
-          <circle cx="102" cy="76" r="6" fill="#2E5A44" opacity="0.65"/>
-          <circle cx="86" cy="86" r="4.5" fill="#E6C875"/>
-          <defs>
-            <linearGradient id="floralB" x1="108" y1="12" x2="12" y2="108" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#2E5A44"/>
-              <stop offset="0.5" stop-color="#C59B43"/>
-              <stop offset="1" stop-color="#E6C875"/>
-            </linearGradient>
-          </defs>
+      <div class="corner-ornament top-right" aria-hidden="true">
+        <svg viewBox="0 0 100 100" fill="none">
+          <path d="M92 92V28C92 16.954 83.046 8 72 8H8" stroke="#C99E32" stroke-width="1.6"/>
+          <path d="M84 68V28C84 21.373 78.627 16 72 16H32" stroke="#141414" stroke-width="1"/>
+          <path d="M76 24L68 16L60 24L68 32L76 24Z" fill="#C99E32" opacity="0.85"/>
+        </svg>
+      </div>
+      <div class="corner-ornament bottom-left" aria-hidden="true">
+        <svg viewBox="0 0 100 100" fill="none">
+          <path d="M8 8V72C8 83.046 16.954 92 28 92H92" stroke="#C99E32" stroke-width="1.6"/>
+          <path d="M16 32V72C16 78.627 21.373 84 28 84H68" stroke="#141414" stroke-width="1"/>
+          <path d="M24 76L32 84L40 76L32 68L24 76Z" fill="#C99E32" opacity="0.85"/>
+        </svg>
+      </div>
+      <div class="corner-ornament bottom-right" aria-hidden="true">
+        <svg viewBox="0 0 100 100" fill="none">
+          <path d="M92 8V72C92 83.046 83.046 92 72 92H8" stroke="#C99E32" stroke-width="1.6"/>
+          <path d="M84 32V72C84 78.627 78.627 84 72 84H32" stroke="#141414" stroke-width="1"/>
+          <path d="M76 76L68 84L60 76L68 68L76 76Z" fill="#C99E32" opacity="0.85"/>
         </svg>
       </div>
 
-      <!-- Header -->
+      <!-- Header with Arabic Calligraphy -->
       <header class="card-header">
-        <div class="badge-pill">Wedding Invitation</div>
-        <p class="bismillah-sub">With Joy &amp; Blessings</p>
-        <p class="invite-lead">Together with our loved ones, we invite you to celebrate the wedding of</p>
+        <p class="bismillah-arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <div class="badge-pill">
+          <span>Wedding Invitation</span>
+          <span class="badge-dot">•</span>
+          <span lang="ar" dir="rtl">دعوة زفاف</span>
+        </div>
+        <p class="invite-lead">
+          In the name of Allah, the Most Gracious, the Most Merciful.<br />
+          We cordially invite you to grace the wedding ceremony of
+        </p>
       </header>
 
-      <!-- Couple Names -->
-      <section class="couple-section" aria-label="Couple">
-        <h2 class="groom-name">Ameen</h2>
+      <!-- Couple & Parents Section -->
+      <section class="couple-section" aria-label="Bride and Groom">
+        <div class="person-block">
+          <h2 class="couple-name">Ameen M K</h2>
+          <p class="parent-name">Son of <strong>Manoj Babu</strong></p>
+        </div>
+
         <div class="ampersand-wrap" aria-hidden="true">
           <span class="line"></span>
           <span class="ampersand">&amp;</span>
           <span class="line"></span>
         </div>
-        <h2 class="bride-name">Nooha</h2>
+
+        <div class="person-block">
+          <h2 class="couple-name">Nooh K</h2>
+          <p class="parent-name">Daughter of <strong>Sarfuddin</strong></p>
+        </div>
       </section>
 
-      <!-- Divider -->
-      <div class="ornament-divider" aria-hidden="true">
-        <span></span>
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="url(#heartGrad)"/>
-          <defs>
-            <linearGradient id="heartGrad" x1="2" y1="3" x2="22" y2="21" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#C59B43"/>
-              <stop offset="1" stop-color="#8F6A1E"/>
-            </linearGradient>
-          </defs>
-        </svg>
-        <span></span>
+      <!-- Arabic Dua Divider -->
+      <div class="dua-block">
+        <p class="dua-arabic" lang="ar" dir="rtl">
+          بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+        </p>
+        <p class="dua-trans">May Allah bless you both and unite you in goodness</p>
       </div>
 
-      <!-- Date & Venue Details -->
+      <!-- Date, Time & Venue Details -->
       <section class="details-grid" aria-label="Event Details">
-        <div class="detail-box date-box">
+        <div class="detail-box">
           <div class="detail-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
               <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
               <line x1="16" y1="2" x2="16" y2="6"/>
               <line x1="8" y1="2" x2="8" y2="6"/>
               <line x1="3" y1="10" x2="21" y2="10"/>
             </svg>
           </div>
-          <span class="detail-label">Save the Date</span>
-          <strong class="detail-value" id="displayDate">Jan 17</strong>
-          <span class="detail-note" id="displayDateNote">Mark your calendar</span>
+          <span class="detail-label">Date</span>
+          <strong class="detail-value" id="displayDate">17 January 2027</strong>
+          <span class="detail-note" id="displayDateNote">Sunday</span>
+        </div>
+
+        <div class="detail-box">
+          <div class="detail-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <span class="detail-label">Time</span>
+          <strong class="detail-value">4:00 PM</strong>
+          <span class="detail-note">Evening</span>
         </div>
 
         <div class="detail-box venue-box">
           <div class="detail-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
               <circle cx="12" cy="10" r="3"/>
             </svg>
@@ -165,7 +184,7 @@
           target="_blank"
           rel="noopener noreferrer"
         >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
             <line x1="9" y1="3" x2="9" y2="18"/>
             <line x1="15" y1="6" x2="15" y2="21"/>
@@ -174,7 +193,7 @@
         </a>
 
         <button class="action-btn secondary" id="shareBtn" type="button">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
             <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
             <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
@@ -183,7 +202,7 @@
         </button>
 
         <button class="action-btn ghost" id="editDateBtn" type="button" title="Change date">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 20h9"/>
             <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
           </svg>
@@ -195,7 +214,7 @@
       <footer class="card-footer">
         <p class="footer-verse">Your presence and prayers will make our day truly memorable.</p>
         <div class="color-dots" aria-hidden="true">
-          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span>
         </div>
       </footer>
     </article>
@@ -205,24 +224,24 @@
   <div class="modal-backdrop" id="dateModal" hidden>
     <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <h3 id="modalTitle">Update Wedding Date</h3>
-      <p class="modal-desc">Enter the date text you want displayed on the invitation card.</p>
+      <p class="modal-desc">Enter the date and day you want displayed on the invitation card.</p>
       <form id="dateForm">
         <label class="field-label" for="dateInput">Date</label>
         <input
           class="field-input"
           id="dateInput"
           type="text"
-          value="Jan 17"
-          placeholder="e.g. Jan 17"
+          value="17 January 2027"
+          placeholder="e.g. 17 January 2027"
           required
         />
-        <label class="field-label" for="noteInput">Subtext (optional)</label>
+        <label class="field-label" for="noteInput">Day / Subtext</label>
         <input
           class="field-input"
           id="noteInput"
           type="text"
-          value="Mark your calendar"
-          placeholder="e.g. Mark your calendar"
+          value="Sunday"
+          placeholder="e.g. Sunday"
         />
         <div class="modal-actions">
           <button class="action-btn ghost" id="cancelModalBtn" type="button">Cancel</button>
