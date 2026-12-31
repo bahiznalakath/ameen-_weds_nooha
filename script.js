@@ -37,12 +37,12 @@ document.addEventListener("DOMContentLoaded", () => {
   // Share button
   shareBtn.addEventListener("click", async () => {
     const shareText =
-      "You're invited to the wedding of Ameen M K & Nooh K on 17 January 2027 (Sunday) at 4:00 PM — EP Garden, Chathalloor.";
+      "You're invited to the wedding of Ameen M K & Nooha K on 17 January 2027 (Sunday) at 4:00 PM — EP Gard.";
 
     if (navigator.share) {
       try {
         await navigator.share({
-          title: "Ameen M K & Nooh K — Wedding Invitation",
+          title: "Ameen M K & Nooha K — Wedding Invitation",
           text: shareText,
           url: window.location.href,
         });
@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
       await navigator.clipboard.writeText(`${shareText} ${window.location.href}`);
       showToast("Invitation details copied!");
     } catch {
-      showToast("Ready to share: Ameen M K & Nooh K");
+      showToast("Ready to share: Ameen M K & Nooha K");
     }
   });
 });
