@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ameen M K &amp; Nooha K — Wedding Invitation</title>
   <meta name="description" content="17 January 2027 (Sunday) • Evening 4:00 PM • EP Gard. You are cordially invited to the wedding of Ameen M K &amp; Nooha K." />
-  <meta name="theme-color" content="#0c0c0d" />
+  <meta name="theme-color" content="#4A5C3D" />
 
   <!-- Open Graph / WhatsApp Link Preview -->
   <meta property="og:type" content="website" />
@@ -23,211 +23,475 @@
   <meta name="twitter:title" content="Ameen M K &amp; Nooha K — Wedding Invitation" />
   <meta name="twitter:description" content="Sunday, 17 January 2027 • Evening 4:00 PM • EP Gard" />
   <meta name="twitter:image" content="https://ameen-weds-nooha.vercel.app/og-image.png" />
+
+  <!-- Google Fonts (Royal Grace Typography) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Obsidian Black & Gold ambient background -->
-  <div class="bg-canvas" aria-hidden="true">
-    <div class="arabesque-pattern"></div>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div id="petals-container"></div>
-  </div>
+  <!-- Hidden SVG ClipPath for Heart Scratch Card -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="royal-heart-clip" clipPathUnits="objectBoundingBox">
+        <path d="M0.5,0.92 C0.48,0.90 0.04,0.62 0.04,0.32 C0.04,0.14 0.18,0.03 0.34,0.03 C0.43,0.03 0.48,0.08 0.5,0.14 C0.52,0.08 0.57,0.03 0.66,0.03 C0.82,0.03 0.96,0.14 0.96,0.32 C0.96,0.62 0.52,0.90 0.5,0.92 Z" />
+      </clipPath>
+    </defs>
+  </svg>
 
-  <!-- Cover Overlay -->
-  <div class="cover-overlay" id="coverOverlay" role="dialog" aria-label="Wedding Invitation Cover">
-    <div class="cover-card">
-      <p class="cover-arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-      <div class="cover-ornament" aria-hidden="true">
-        <svg viewBox="0 0 220 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M12 18H86M134 18H208" stroke="url(#goldLine)" stroke-width="1.2" stroke-linecap="round"/>
-          <path d="M110 4L122 18L110 32L98 18L110 4Z" stroke="#E5C158" stroke-width="1.3" fill="rgba(212,175,55,0.16)"/>
-          <circle cx="110" cy="18" r="3" fill="#E5C158"/>
-          <defs>
-            <linearGradient id="goldLine" x1="12" y1="18" x2="208" y2="18" gradientUnits="userSpaceOnUse">
-              <stop stop-color="transparent"/>
-              <stop offset="0.3" stop-color="#D4AF37"/>
-              <stop offset="0.7" stop-color="#D4AF37"/>
-              <stop offset="1" stop-color="transparent"/>
-            </linearGradient>
-          </defs>
-        </svg>
-      </div>
-      <p class="cover-kicker">Nikah Invitation • دعوة زفاف</p>
-      <h1 class="cover-names">
-        <span>Ameen M K</span>
-        <span class="cover-amp">&amp;</span>
-        <span>Nooha K</span>
-      </h1>
-      <p class="cover-date">17 January 2027 • Sunday</p>
-      <button class="open-btn" id="openCardBtn" type="button">
-        <span>Open Invitation</span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-        </svg>
-      </button>
+  <!-- Subtle Gold Micro-Pattern Overlay -->
+  <div class="micro-pattern" aria-hidden="true"></div>
+
+  <!-- Opening Cover Screen (Royal Grace Baroque Plaque) -->
+  <div class="opening-screen" id="coverOverlay" role="dialog" aria-label="Tap to Open Wedding Invitation">
+    <div class="opening-leaves opening-leaves-left" aria-hidden="true">
+      <svg viewBox="0 0 180 220" fill="none">
+        <path d="M10 190 C45 145, 78 100, 125 55" stroke="#49573E" stroke-width="2" opacity="0.65"/>
+        <ellipse cx="62" cy="138" rx="28" ry="12" transform="rotate(-38 62 138)" fill="#58674B" opacity="0.72"/>
+        <ellipse cx="92" cy="105" rx="26" ry="11" transform="rotate(-32 92 105)" fill="#4D5C41" opacity="0.78"/>
+        <ellipse cx="122" cy="72" rx="22" ry="10" transform="rotate(-42 122 72)" fill="#627254" opacity="0.75"/>
+        <ellipse cx="42" cy="115" rx="22" ry="10" transform="rotate(14 42 115)" fill="#4E5D42" opacity="0.68"/>
+        <ellipse cx="78" cy="78" rx="20" ry="9" transform="rotate(18 78 78)" fill="#5D6D4F" opacity="0.68"/>
+      </svg>
     </div>
+    <div class="opening-leaves opening-leaves-right" aria-hidden="true">
+      <svg viewBox="0 0 180 220" fill="none">
+        <path d="M170 190 C135 145, 102 100, 55 55" stroke="#49573E" stroke-width="2" opacity="0.65"/>
+        <ellipse cx="118" cy="138" rx="28" ry="12" transform="rotate(38 118 138)" fill="#58674B" opacity="0.72"/>
+        <ellipse cx="88" cy="105" rx="26" ry="11" transform="rotate(32 88 105)" fill="#4D5C41" opacity="0.78"/>
+        <ellipse cx="58" cy="72" rx="22" ry="10" transform="rotate(42 58 72)" fill="#627254" opacity="0.75"/>
+        <ellipse cx="138" cy="115" rx="22" ry="10" transform="rotate(-14 138 115)" fill="#4E5D42" opacity="0.68"/>
+        <ellipse cx="102" cy="78" rx="20" ry="9" transform="rotate(-18 102 78)" fill="#5D6D4F" opacity="0.68"/>
+      </svg>
+    </div>
+
+    <button class="baroque-plaque" id="openCardBtn" type="button" aria-label="Tap to open invitation">
+      <!-- Ornate Baroque Frame SVG -->
+      <svg class="plaque-frame" viewBox="0 0 320 420" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="plaqueCream" x1="0" y1="0" x2="320" y2="420" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#F7F1E3"/>
+            <stop offset="55%" stop-color="#EFE6D3"/>
+            <stop offset="100%" stop-color="#E4D7BE"/>
+          </linearGradient>
+          <linearGradient id="goldTrim" x1="0" y1="0" x2="320" y2="420" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#B9974B"/>
+            <stop offset="50%" stop-color="#8B6F32"/>
+            <stop offset="100%" stop-color="#C5A35A"/>
+          </linearGradient>
+        </defs>
+        <!-- Outer scalloped plaque -->
+        <path
+          d="M160 12 C188 12 204 28 214 40 C238 38 262 52 270 76 C290 88 296 112 288 134 C306 150 310 176 296 196 C308 206 312 210 312 210 C312 210 308 214 296 224 C310 244 306 270 288 286 C296 308 290 332 270 344 C262 368 238 382 214 380 C204 392 188 408 160 408 C132 408 116 392 106 380 C82 382 58 368 50 344 C30 332 24 308 32 286 C14 270 10 244 24 224 C12 214 8 210 8 210 C8 210 12 206 24 196 C10 176 14 150 32 134 C24 112 30 88 50 76 C58 52 82 38 106 40 C116 28 132 12 160 12 Z"
+          fill="url(#plaqueCream)"
+          stroke="url(#goldTrim)"
+          stroke-width="2.4"
+        />
+        <!-- Inner gold scroll border -->
+        <path
+          d="M160 28 C182 28 196 42 204 52 C224 50 246 62 254 84 C272 94 276 116 268 136 C284 150 288 174 276 192 L292 210 L276 228 C288 246 284 270 268 284 C276 304 272 326 254 336 C246 358 224 370 204 368 C196 378 182 392 160 392 C138 392 124 378 116 368 C96 370 74 358 66 336 C48 326 44 304 52 284 C36 270 32 246 44 228 L28 210 L44 192 C32 174 36 150 52 136 C44 116 48 94 66 84 C74 62 96 50 116 52 C124 42 138 28 160 28 Z"
+          stroke="url(#goldTrim)"
+          stroke-width="1.3"
+          opacity="0.85"
+        />
+        <!-- Pearl accents top & bottom -->
+        <circle cx="160" cy="30" r="5" fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.9"/>
+        <circle cx="149" cy="35" r="3.5" fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.8"/>
+        <circle cx="171" cy="35" r="3.5" fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.8"/>
+        <circle cx="160" cy="390" r="5" fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.9"/>
+        <circle cx="149" cy="385" r="3.5" fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.8"/>
+        <circle cx="171" cy="385" r="3.5" fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.8"/>
+      </svg>
+
+      <div class="plaque-content">
+        <p class="plaque-arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <div class="plaque-sprig" aria-hidden="true">
+          <svg width="46" height="36" viewBox="0 0 46 36" fill="none">
+            <path d="M23 32V8" stroke="#8B6F32" stroke-width="1.4"/>
+            <path d="M23 10C18 4 14 7 23 16C32 7 28 4 23 10Z" fill="#9A7B38"/>
+            <path d="M23 20C15 16 11 20 18 25C20 26 23 24 23 20Z" fill="#9A7B38"/>
+            <path d="M23 20C31 16 35 20 28 25C26 26 23 24 23 20Z" fill="#9A7B38"/>
+          </svg>
+        </div>
+        <div class="plaque-rule"><span></span><i></i><span></span></div>
+        <span class="plaque-cta">TAP TO OPEN</span>
+        <div class="plaque-rule"><span></span><i></i><span></span></div>
+        <p class="plaque-names">Ameen M K &amp; Nooha K</p>
+      </div>
+    </button>
   </div>
 
-  <!-- Main Invitation Card -->
-  <main class="page-wrapper" id="mainCard">
-    <article class="invitation-card">
-      <!-- Gold & Black Arch Border -->
-      <div class="card-border-outer" aria-hidden="true"></div>
-      <div class="card-border-inner" aria-hidden="true"></div>
+  <!-- Fixed Side Botanical Vine Borders -->
+  <div class="side-vines side-vines-left" aria-hidden="true"></div>
+  <div class="side-vines side-vines-right" aria-hidden="true"></div>
 
-      <!-- Arabesque Corner Ornaments -->
-      <div class="corner-ornament top-left" aria-hidden="true">
-        <svg viewBox="0 0 100 100" fill="none">
-          <path d="M8 92V28C8 16.954 16.954 8 28 8H92" stroke="#C99E32" stroke-width="1.6"/>
-          <path d="M16 68V28C16 21.373 21.373 16 28 16H68" stroke="#141414" stroke-width="1"/>
-          <path d="M24 24L32 16L40 24L32 32L24 24Z" fill="#C99E32" opacity="0.85"/>
+  <!-- Floating Controls -->
+  <button class="floating-scroll-btn" id="autoScrollBtn" type="button" aria-label="Toggle auto scroll" title="Auto Scroll">
+    <svg id="scrollPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+      <polygon points="6 4 20 12 6 20 6 4"/>
+    </svg>
+    <svg id="scrollPauseIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" hidden>
+      <rect x="6" y="4" width="4" height="16"/>
+      <rect x="14" y="4" width="4" height="16"/>
+    </svg>
+  </button>
+
+  <button class="floating-share-btn" id="floatingShareBtn" type="button" aria-label="Share Invitation">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+      <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+    </svg>
+    <span>Share Invite</span>
+  </button>
+
+  <!-- Main Linen Invitation Page -->
+  <main class="linen-page" id="mainCard">
+
+    <!-- Section 1: Hero with Draped Curtains & Botanical Corners -->
+    <section class="hero-section" aria-label="Wedding Hero">
+      <!-- Cream Pearl-Tasseled Corner Drapes (SVG) -->
+      <div class="hero-drape hero-drape-left" aria-hidden="true">
+        <svg viewBox="0 0 180 340" fill="none">
+          <path d="M0 0 H155 C120 85, 85 170, 58 265 C35 280, 15 295, 0 305 Z" fill="#F2EAD9" opacity="0.92"/>
+          <path d="M0 0 H110 C82 90, 55 180, 32 275" stroke="#D8C9AD" stroke-width="1.5"/>
+          <path d="M0 0 H68 C48 95, 30 185, 16 285" stroke="#D8C9AD" stroke-width="1.2"/>
+          <!-- Pearl trim along drape edge -->
+          <g fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.6">
+            <circle cx="145" cy="24" r="4"/><circle cx="133" cy="56" r="4"/><circle cx="121" cy="88" r="4"/>
+            <circle cx="109" cy="120" r="4"/><circle cx="97" cy="152" r="4"/><circle cx="84" cy="184" r="4"/>
+            <circle cx="71" cy="216" r="4"/><circle cx="58" cy="248" r="4"/>
+          </g>
+          <!-- Tassel -->
+          <line x1="68" y1="0" x2="68" y2="128" stroke="#C5A35A" stroke-width="2"/>
+          <rect x="61" y="128" width="14" height="10" rx="3" fill="#D4B572"/>
+          <path d="M59 138 L77 138 L81 196 L55 196 Z" fill="#E3D2AC" stroke="#C5A35A" stroke-width="0.8"/>
         </svg>
       </div>
-      <div class="corner-ornament top-right" aria-hidden="true">
-        <svg viewBox="0 0 100 100" fill="none">
-          <path d="M92 92V28C92 16.954 83.046 8 72 8H8" stroke="#C99E32" stroke-width="1.6"/>
-          <path d="M84 68V28C84 21.373 78.627 16 72 16H32" stroke="#141414" stroke-width="1"/>
-          <path d="M76 24L68 16L60 24L68 32L76 24Z" fill="#C99E32" opacity="0.85"/>
-        </svg>
-      </div>
-      <div class="corner-ornament bottom-left" aria-hidden="true">
-        <svg viewBox="0 0 100 100" fill="none">
-          <path d="M8 8V72C8 83.046 16.954 92 28 92H92" stroke="#C99E32" stroke-width="1.6"/>
-          <path d="M16 32V72C16 78.627 21.373 84 28 84H68" stroke="#141414" stroke-width="1"/>
-          <path d="M24 76L32 84L40 76L32 68L24 76Z" fill="#C99E32" opacity="0.85"/>
-        </svg>
-      </div>
-      <div class="corner-ornament bottom-right" aria-hidden="true">
-        <svg viewBox="0 0 100 100" fill="none">
-          <path d="M92 8V72C92 83.046 83.046 92 72 92H8" stroke="#C99E32" stroke-width="1.6"/>
-          <path d="M84 32V72C84 78.627 78.627 84 72 84H32" stroke="#141414" stroke-width="1"/>
-          <path d="M76 76L68 84L60 76L68 68L76 76Z" fill="#C99E32" opacity="0.85"/>
+      <div class="hero-drape hero-drape-right" aria-hidden="true">
+        <svg viewBox="0 0 180 340" fill="none">
+          <path d="M180 0 H25 C60 85, 95 170, 122 265 C145 280, 165 295, 180 305 Z" fill="#F2EAD9" opacity="0.92"/>
+          <path d="M180 0 H70 C98 90, 125 180, 148 275" stroke="#D8C9AD" stroke-width="1.5"/>
+          <path d="M180 0 H112 C132 95, 150 185, 164 285" stroke="#D8C9AD" stroke-width="1.2"/>
+          <g fill="#FAF6EE" stroke="#C5A35A" stroke-width="0.6">
+            <circle cx="35" cy="24" r="4"/><circle cx="47" cy="56" r="4"/><circle cx="59" cy="88" r="4"/>
+            <circle cx="71" cy="120" r="4"/><circle cx="83" cy="152" r="4"/><circle cx="96" cy="184" r="4"/>
+            <circle cx="109" cy="216" r="4"/><circle cx="122" cy="248" r="4"/>
+          </g>
+          <line x1="112" y1="0" x2="112" y2="128" stroke="#C5A35A" stroke-width="2"/>
+          <rect x="105" y="128" width="14" height="10" rx="3" fill="#D4B572"/>
+          <path d="M103 138 L121 138 L125 196 L99 196 Z" fill="#E3D2AC" stroke="#C5A35A" stroke-width="0.8"/>
         </svg>
       </div>
 
-      <!-- Header with Arabic Calligraphy -->
-      <header class="card-header">
+      <div class="hero-content">
         <p class="bismillah-arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-        <div class="badge-pill">
-          <span>Wedding Invitation</span>
-          <span class="badge-dot">•</span>
-          <span lang="ar" dir="rtl">دعوة زفاف</span>
-        </div>
-        <p class="invite-lead">
-          In the name of Allah, the Most Gracious, the Most Merciful.<br />
-          We cordially invite you to grace the wedding ceremony of
-        </p>
-      </header>
+        <p class="hero-kicker">We're getting married</p>
 
-      <!-- Couple & Parents Section -->
-      <section class="couple-section" aria-label="Bride and Groom">
-        <div class="person-block">
-          <h2 class="couple-name">Ameen M K</h2>
-          <p class="parent-name">Son of <strong>Manoj Babu</strong></p>
+        <div class="heart-divider hero-divider" aria-hidden="true">
+          <span class="rule"></span>
+          <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span class="rule"></span>
         </div>
 
-        <div class="ampersand-wrap" aria-hidden="true">
-          <span class="line"></span>
-          <span class="ampersand">&amp;</span>
-          <span class="line"></span>
+        <div class="couple-hero">
+          <div class="hero-person">
+            <h1 class="hero-name">Ameen M K</h1>
+            <p class="hero-parent">Son of Manoj Babu</p>
+          </div>
+
+          <span class="hero-amp" aria-hidden="true">&amp;</span>
+
+          <div class="hero-person">
+            <h1 class="hero-name">Nooha K</h1>
+            <p class="hero-parent">Daughter of Shareef</p>
+          </div>
         </div>
 
-        <div class="person-block">
-          <h2 class="couple-name">Nooha K</h2>
-          <p class="parent-name">Daughter of <strong>Shareef</strong></p>
-        </div>
-      </section>
+        <a href="#welcomeSection" class="scroll-cue" aria-label="Scroll to invitation">
+          <span>SCROLL</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </a>
+      </div>
+    </section>
 
-      <!-- Arabic Dua Divider -->
-      <div class="dua-block">
+    <!-- Section 2: Welcome & Blessing -->
+    <section class="section-block welcome-section" id="welcomeSection" aria-label="Welcome Blessing">
+      <div class="heart-divider gold-fade" aria-hidden="true">
+        <span class="rule"></span>
+        <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span class="rule"></span>
+      </div>
+
+      <p class="welcome-quote">
+        In the name of Allah, the Most Gracious, the Most Merciful.<br />
+        With joyful hearts and the blessings of our families, we cordially invite you to grace the wedding ceremony of
+        <strong>Ameen M K &amp; Nooha K</strong>.
+      </p>
+
+      <div class="dua-wrap">
         <p class="dua-arabic" lang="ar" dir="rtl">
           بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
         </p>
         <p class="dua-trans">May Allah bless you both and unite you in goodness</p>
       </div>
 
-      <!-- Date, Time & Venue Details -->
-      <section class="details-grid" aria-label="Event Details">
-        <div class="detail-box">
-          <div class="detail-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-              <line x1="16" y1="2" x2="16" y2="6"/>
-              <line x1="8" y1="2" x2="8" y2="6"/>
-              <line x1="3" y1="10" x2="21" y2="10"/>
-            </svg>
+      <div class="heart-divider gold-fade" aria-hidden="true">
+        <span class="rule"></span>
+        <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span class="rule"></span>
+      </div>
+    </section>
+
+    <!-- Section 3: Scratch to Reveal & Save the Date -->
+    <section class="section-block scratch-section" aria-label="Scratch to Reveal Date">
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 400 40" fill="none">
+          <path d="M10 20 Q 60 5, 110 20 T 210 20 T 310 20 T 390 20" stroke="#6B7D55" stroke-width="1" opacity="0.45"/>
+          <path d="M10 22 Q 60 35, 110 22 T 210 22 T 310 22 T 390 22" stroke="#6B7D55" stroke-width="0.6" opacity="0.28"/>
+          <circle cx="60" cy="13" r="1.8" fill="#6B7D55" opacity="0.5"/>
+          <circle cx="160" cy="27" r="1.8" fill="#6B7D55" opacity="0.5"/>
+          <circle cx="260" cy="13" r="1.8" fill="#6B7D55" opacity="0.5"/>
+          <circle cx="350" cy="25" r="1.8" fill="#6B7D55" opacity="0.5"/>
+        </svg>
+      </div>
+
+      <h2 class="section-heading">Scratch to Reveal</h2>
+      <div class="heart-divider" aria-hidden="true">
+        <span class="rule"></span>
+        <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span class="rule"></span>
+      </div>
+
+      <div class="scratch-wrapper">
+        <div class="heart-card-outer">
+          <div class="heart-card" id="heartCard">
+            <!-- Revealed Date Beneath Foil -->
+            <div class="heart-reveal-content">
+              <strong class="reveal-date">17 January 2027</strong>
+              <span class="reveal-day">Sunday</span>
+              <span class="reveal-time">Evening 4:00 PM</span>
+            </div>
+            <!-- Interactive Scratch Foil Canvas -->
+            <canvas id="scratchCanvas" aria-label="Scratch heart foil to reveal wedding date"></canvas>
           </div>
-          <span class="detail-label">Date</span>
-          <strong class="detail-value">17 January 2027</strong>
-          <span class="detail-note">Sunday</span>
+          <!-- Heart Outline Border -->
+          <svg class="heart-outline-svg" viewBox="0 0 100 92" fill="none" aria-hidden="true">
+            <path d="M50 84.6 C48 82.8 4 57 4 29.4 C4 12.9 18 2.8 34 2.8 C43 2.8 48 7.4 50 12.9 C52 7.4 57 2.8 66 2.8 C82 2.8 96 12.9 96 29.4 C96 57 52 82.8 50 84.6 Z"
+              stroke="hsl(95, 22%, 32%)" stroke-width="1.3" />
+          </svg>
+        </div>
+        <p class="scratch-hint" id="scratchHint">Rub the heart to reveal the date (or tap)</p>
+      </div>
+
+      <a
+        class="save-date-btn"
+        href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ameen+M+K+%26+Nooha+K+%E2%80%94+Wedding&dates=20270117T103000Z/20270117T143000Z&details=Wedding+ceremony+of+Ameen+M+K+(Son+of+Manoj+Babu)+%26+Nooha+K+(Daughter+of+Shareef).+Time:+Evening+4:00+PM.&location=EP+Gard"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+          <line x1="12" y1="14" x2="12" y2="18"/><line x1="10" y1="16" x2="14" y2="16"/>
+        </svg>
+        <span>Save the Date</span>
+      </a>
+    </section>
+
+    <!-- Section 4: Counting Down to Forever -->
+    <section class="section-block countdown-section" aria-label="Wedding Countdown">
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 400 40" fill="none">
+          <path d="M10 20 Q 60 5, 110 20 T 210 20 T 310 20 T 390 20" stroke="#6B7D55" stroke-width="1" opacity="0.45"/>
+          <path d="M10 22 Q 60 35, 110 22 T 210 22 T 310 22 T 390 22" stroke="#6B7D55" stroke-width="0.6" opacity="0.28"/>
+          <circle cx="90" cy="24" r="1.8" fill="#6B7D55" opacity="0.5"/>
+          <circle cx="210" cy="20" r="1.8" fill="#6B7D55" opacity="0.5"/>
+          <circle cx="320" cy="14" r="1.8" fill="#6B7D55" opacity="0.5"/>
+        </svg>
+      </div>
+
+      <h2 class="section-heading">Counting Down to Forever</h2>
+      <div class="heart-divider" aria-hidden="true">
+        <span class="rule"></span>
+        <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span class="rule"></span>
+      </div>
+
+      <div class="countdown-grid" id="countdownGrid">
+        <div class="countdown-item">
+          <div class="countdown-box"><span id="cdDays">00</span></div>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-box"><span id="cdHours">00</span></div>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-box"><span id="cdMinutes">00</span></div>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-box"><span id="cdSeconds">00</span></div>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Program Timeline -->
+    <section class="section-block timeline-section" aria-label="Program Timeline">
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 400 40" fill="none">
+          <path d="M10 20 Q 60 5, 110 20 T 210 20 T 310 20 T 390 20" stroke="#6B7D55" stroke-width="1" opacity="0.45"/>
+          <circle cx="110" cy="20" r="1.8" fill="#6B7D55" opacity="0.5"/>
+          <circle cx="290" cy="20" r="1.8" fill="#6B7D55" opacity="0.5"/>
+        </svg>
+      </div>
+
+      <div class="section-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <polyline points="12 6 12 12 16 14"/>
+        </svg>
+      </div>
+      <h2 class="section-heading">Program Timeline</h2>
+      <div class="heart-divider" aria-hidden="true">
+        <span class="rule"></span>
+        <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span class="rule"></span>
+      </div>
+
+      <div class="timeline-card">
+        <div class="timeline-date-header">
+          <span></span>
+          <h3>Sunday, Jan 17, 2027</h3>
+          <span></span>
         </div>
 
-        <div class="detail-box">
-          <div class="detail-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/>
-              <polyline points="12 6 12 12 16 14"/>
-            </svg>
+        <div class="timeline-row">
+          <div class="timeline-time">4:00 PM</div>
+          <div class="timeline-details">
+            <h4>Nikah &amp; Wedding Ceremony</h4>
+            <p>Evening Celebration • EP Gard</p>
           </div>
-          <span class="detail-label">Time</span>
-          <strong class="detail-value">4:00 PM</strong>
-          <span class="detail-note">Evening</span>
         </div>
+      </div>
+    </section>
 
-        <div class="detail-box venue-box">
-          <div class="detail-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-          </div>
-          <span class="detail-label">Venue</span>
-          <strong class="detail-value" id="displayVenue">EP Gard</strong>
-        </div>
-      </section>
+    <!-- Section 6: Venue & Map -->
+    <section class="section-block venue-section" aria-label="Wedding Venue">
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 400 40" fill="none">
+          <path d="M10 20 Q 60 5, 110 20 T 210 20 T 310 20 T 390 20" stroke="#6B7D55" stroke-width="1" opacity="0.45"/>
+          <circle cx="80" cy="16" r="1.8" fill="#6B7D55" opacity="0.5"/>
+          <circle cx="240" cy="24" r="1.8" fill="#6B7D55" opacity="0.5"/>
+        </svg>
+      </div>
 
-      <!-- Action Buttons -->
-      <section class="actions-row" aria-label="Quick Actions">
+      <div class="section-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+      </div>
+      <h2 class="section-heading">Venue</h2>
+      <div class="heart-divider" aria-hidden="true">
+        <span class="rule"></span>
+        <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span class="rule"></span>
+      </div>
+
+      <h3 class="venue-name" id="displayVenue">EP Gard</h3>
+      <p class="venue-sub">Sunday, 17 January 2027 • Evening 4:00 PM</p>
+
+      <div class="map-frame-wrap">
+        <iframe
+          title="EP Gard Location Map"
+          src="https://maps.google.com/maps?q=EP+Gard&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+
+      <div class="actions-row">
         <a
-          class="action-btn primary"
+          class="royal-btn primary"
           id="mapLink"
           href="https://www.google.com/maps/search/?api=1&query=EP+Gard"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
             <line x1="9" y1="3" x2="9" y2="18"/>
             <line x1="15" y1="6" x2="15" y2="21"/>
           </svg>
-          <span>View Location</span>
+          <span>Open in Maps</span>
         </a>
 
-        <button class="action-btn secondary" id="shareBtn" type="button">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button class="royal-btn outline" id="shareBtn" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
             <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
             <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
           </svg>
           <span>Share Card</span>
         </button>
-      </section>
+      </div>
+    </section>
 
-      <!-- Footer -->
-      <footer class="card-footer">
-        <p class="footer-verse">Your presence and prayers will make our day truly memorable.</p>
-        <div class="color-dots" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </div>
-      </footer>
-    </article>
+    <!-- Section 7: Closing & Footer -->
+    <section class="section-block closing-section" aria-label="Closing">
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 400 40" fill="none">
+          <path d="M10 20 Q 60 5, 110 20 T 210 20 T 310 20 T 390 20" stroke="#6B7D55" stroke-width="1" opacity="0.45"/>
+          <path d="M10 22 Q 60 35, 110 22 T 210 22 T 310 22 T 390 22" stroke="#6B7D55" stroke-width="0.6" opacity="0.28"/>
+        </svg>
+      </div>
+
+      <h2 class="section-heading closing-heading">We can't wait to celebrate with you!</h2>
+      <p class="closing-couple">Ameen M K &amp; Nooha K</p>
+
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 400 40" fill="none">
+          <path d="M10 20 Q 60 5, 110 20 T 210 20 T 310 20 T 390 20" stroke="#6B7D55" stroke-width="1" opacity="0.45"/>
+        </svg>
+      </div>
+    </section>
+
+    <footer class="royal-footer">
+      <svg class="corner-flourish top-left" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 88 C12 42, 42 12, 88 12 M24 72 C24 44, 44 24, 72 24 M18 42 C32 42, 42 32, 42 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <svg class="corner-flourish top-right" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 88 C12 42, 42 12, 88 12 M24 72 C24 44, 44 24, 72 24 M18 42 C32 42, 42 32, 42 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+
+      <p class="footer-names">Ameen M K &amp; Nooha K</p>
+      <p class="footer-note">Your presence and prayers will make our day truly memorable.</p>
+      <p class="footer-meta">17 January 2027 • Evening 4:00 PM • EP Gard</p>
+    </footer>
   </main>
 
   <!-- Toast notification -->
