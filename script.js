@@ -184,7 +184,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   async function handleShare() {
     const shareText =
-      "You're invited to the wedding of Ameen M K & Nooha K on 17 January 2027 (Sunday) at 4:00 PM — EP Garden.";
+      "You're invited to the wedding of Ameen M K & Nooha K on 17 January 2027 (Sunday) at 4:00 PM — EP Gardene.";
 
     if (navigator.share) {
       try {
